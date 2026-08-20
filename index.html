@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Nour El Djemaa — Gâteaux artisanaux et traditionnels algériens. Commandez en ligne ou sur WhatsApp."/>
+  <meta property="og:title" content="Nour El Djemaa | Gâteaux Artisanaux Algériens"/>
+  <meta property="og:description" content="Saveurs authentiques, recettes ancestrales, façonnés à la main avec amour."/>
+  <title>Nour El Djemaa | Gâteaux Artisanaux Algériens</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Tajawal:wght@300;400;500;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<!-- ========== FLOATING WHATSAPP ========== -->
+<div class="floating-buttons">
+  <a href="#" class="btn-whatsapp-float" id="whatsappFloat" target="_blank" title="Commander sur WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+
+<!-- ========== NAVBAR ========== -->
+<header id="navbar">
+  <!-- Bandeau défilant WhatsApp -->
+  <a href="#" id="whatsappGroupBanner" class="whatsapp-marquee" target="_blank" aria-label="Rejoindre notre groupe WhatsApp">
+    <div class="marquee-track" aria-hidden="true">
+      <span><i class="fab fa-whatsapp"></i> <b data-fr="Rejoindre notre groupe WhatsApp" data-ar="انضم إلى مجموعة واتساب الخاصة بنا">Rejoindre notre groupe WhatsApp</b><em>✦</em></span>
+      <span><i class="fab fa-whatsapp"></i> <b data-fr="Rejoindre notre groupe WhatsApp" data-ar="انضم إلى مجموعة واتساب الخاصة بنا">Rejoindre notre groupe WhatsApp</b><em>✦</em></span>
+      <span><i class="fab fa-whatsapp"></i> <b data-fr="Rejoindre notre groupe WhatsApp" data-ar="انضم إلى مجموعة واتساب الخاصة بنا">Rejoindre notre groupe WhatsApp</b><em>✦</em></span>
+      <span><i class="fab fa-whatsapp"></i> <b data-fr="Rejoindre notre groupe WhatsApp" data-ar="انضم إلى مجموعة واتساب الخاصة بنا">Rejoindre notre groupe WhatsApp</b><em>✦</em></span>
+    </div>
+  </a>
+  <div class="nav-container">
+    <a href="#hero" class="logo">
+      <span class="logo-ar">نور</span>
+      <span class="logo-sep">✦</span>
+      <span class="logo-fr">Nour El Djemaa</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#services"      data-fr="Services"     data-ar="خدماتنا">Services</a>
+      <a href="#products"      data-fr="Boutique"     data-ar="المتجر">Boutique</a>
+      <a href="#gallery"       data-fr="Galerie"      data-ar="المعرض">Galerie</a>
+      <a href="#testimonials"  data-fr="Avis"         data-ar="آراء">Avis</a>
+      <a href="#location"      data-fr="Localisation" data-ar="موقعنا">Localisation</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="lang-toggle" id="langToggle">
+        <span id="langLabel">العربية</span>
+      </button>
+      <button class="cart-btn" id="cartBtn" aria-label="Panier">
+        <i class="fas fa-shopping-bag"></i>
+        <span class="cart-badge" id="cartBadge">0</span>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ========== HERO ========== -->
+<section id="hero">
+  <video autoplay muted loop playsinline class="hero-video" id="heroVideo">
+    <source src="hero-video.mp4" type="video/mp4"/>
+  </video>
+  <div class="hero-overlay"></div>
+  <div class="hero-pattern"></div>
+
+  <div class="hero-content" id="heroContent">
+    <p class="hero-eyebrow" data-fr="Artisanat Algérien Authentique" data-ar="الصنع اليدوي الجزائري الأصيل">Artisanat Algérien Authentique</p>
+    <h1 class="hero-title">
+      <span data-fr="Gâteaux" data-ar="حلويات">Gâteaux</span><br>
+      <em data-fr="Artisanaux" data-ar="تقليدية">Artisanaux</em>
+    </h1>
+    <p class="hero-subtitle" data-fr="Saveurs authentiques, recettes ancestrales,&lt;br&gt;façonnés à la main avec amour" data-ar="نكهات أصيلة، وصفات موروثة جيلاً بعد جيل،&lt;br&gt;مصنوعة بالحب">
+      Saveurs authentiques, recettes ancestrales,<br>façonnés à la main avec amour
+    </p>
+    <div class="hero-ctas">
+      <a href="#products" class="btn-primary" data-fr="Commander maintenant" data-ar="اطلب الآن">Commander maintenant</a>
+      <a href="#" class="btn-secondary" id="heroGroupBtn" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span data-fr="Rejoindre le groupe" data-ar="انضم للمجموعة">Rejoindre le groupe</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ========== HOURS RIBBON ========== -->
+<div class="hours-ribbon">
+  <div class="hours-inner">
+    <div class="hours-status">
+      <span class="status-dot" id="statusDot"></span>
+      <span id="statusText"></span>
+    </div>
+    <div class="hours-divider">|</div>
+    <div class="hours-schedule" data-fr="Lun–Sam : 08h–20h &nbsp;·&nbsp; Dim : 09h–14h" data-ar="الاثنين–السبت: 08:00–20:00 &nbsp;·&nbsp; الأحد: 09:00–14:00">
+      Lun–Sam : 08h–20h &nbsp;·&nbsp; Dim : 09h–14h
+    </div>
+  </div>
+</div>
+
+<!-- ========== ABOUT ========== -->
+<section id="about" class="section-about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-col">
+        <div class="about-img-frame">
+          <img src="images/about.jpg" alt="Fabrication artisanale"
+               onerror="this.parentElement.style.background='linear-gradient(135deg,#C8973A,#3A1C0A)';this.style.display='none'"/>
+        </div>
+        <div class="about-badge">
+          <span class="badge-num">15+</span>
+          <span class="badge-lbl" data-fr="Années d'expérience" data-ar="سنوات من الخبرة">Années d'expérience</span>
+        </div>
+      </div>
+      <div class="about-text reveal">
+        <p class="section-eyebrow" data-fr="Notre histoire" data-ar="قصتنا">Notre histoire</p>
+        <h2 data-fr="L'art de la pâtisserie algérienne" data-ar="فن الحلويات الجزائرية">L'art de la pâtisserie algérienne</h2>
+        <p data-fr="Depuis 2009, nous perpétuons des recettes ancestrales transmises de génération en génération. Chaque gâteau est façonné à la main, avec des ingrédients naturels soigneusement sélectionnés : amandes fraîches, miel pur, eau de fleur d'oranger, cannelle de Ceylan..." data-ar="منذ عام 2009، نحافظ على الوصفات التقليدية المتوارثة جيلاً بعد جيل. تُصنع كل قطعة باليد، من مكونات طبيعية مختارة بعناية: لوز طازج، عسل نقي، ماء زهر البرتقال، قرفة سيلان...">
+          Depuis 2009, nous perpétuons des recettes ancestrales transmises de génération en génération. Chaque gâteau est façonné à la main, avec des ingrédients naturels soigneusement sélectionnés : amandes fraîches, miel pur, eau de fleur d'oranger, cannelle de Ceylan...
+        </p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num">500+</span>
+            <span class="stat-lbl" data-fr="Clients fidèles" data-ar="عملاء أوفياء">Clients fidèles</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">30+</span>
+            <span class="stat-lbl" data-fr="Variétés" data-ar="نوع حلوى">Variétés</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">100%</span>
+            <span class="stat-lbl" data-fr="Fait maison" data-ar="صنع يدوي">Fait maison</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="zellige-divider"></div>
+</section>
+
+<!-- ========== SERVICES ========== -->
+<section id="services" class="section-services">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow light" data-fr="Ce que nous offrons" data-ar="ما نقدمه">Ce que nous offrons</p>
+      <h2 class="light" data-fr="Nos Services" data-ar="خدماتنا">Nos Services</h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="svc-icon"><i class="fas fa-birthday-cake"></i></div>
+        <h3 data-fr="Commandes sur mesure" data-ar="طلبات خاصة">Commandes sur mesure</h3>
+        <p data-fr="Gâteaux personnalisés pour mariages, fiançailles, anniversaires et toutes occasions spéciales." data-ar="حلويات مخصصة للأعراس، الخطوبات، أعياد الميلاد وجميع المناسبات.">Gâteaux personnalisés pour mariages, fiançailles, anniversaires et toutes occasions spéciales.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="svc-icon"><i class="fas fa-motorcycle"></i></div>
+        <h3 data-fr="Livraison à domicile" data-ar="توصيل للمنزل">Livraison à domicile</h3>
+        <p data-fr="Livraison rapide et soignée dans toute la wilaya. Emballage cadeau inclus sur demande." data-ar="توصيل سريع وعناية فائقة في جميع أنحاء الولاية. تغليف هدايا عند الطلب.">Livraison rapide et soignée dans toute la wilaya. Emballage cadeau inclus sur demande.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="svc-icon"><i class="fas fa-gift"></i></div>
+        <h3 data-fr="Boîtes cadeaux" data-ar="علب هدايا">Boîtes cadeaux</h3>
+        <p data-fr="Emballages élégants et luxueux pour offrir avec classe lors de vos événements et cérémonies." data-ar="تغليف أنيق وفاخر لإهداء بأناقة خلال مناسباتكم وحفلاتكم.">Emballages élégants et luxueux pour offrir avec classe lors de vos événements et cérémonies.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="svc-icon"><i class="fas fa-mosque"></i></div>
+        <h3 data-fr="Pâtisseries de fête" data-ar="حلويات الأعياد">Pâtisseries de fête</h3>
+        <p data-fr="Assortiments spéciaux Aïd, Mawlid, Ramadhan et toutes fêtes traditionnelles algériennes." data-ar="تشكيلات خاصة للعيد، المولد النبوي، رمضان وجميع الأعياد الجزائرية.">Assortiments spéciaux Aïd, Mawlid, Ramadhan et toutes fêtes traditionnelles algériennes.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="svc-icon"><i class="fas fa-leaf"></i></div>
+        <h3 data-fr="100% Naturel" data-ar="طبيعي 100٪">100% Naturel</h3>
+        <p data-fr="Sans conservateurs, sans colorants artificiels. Seulement les meilleurs ingrédients naturels." data-ar="بدون مواد حافظة أو ألوان صناعية. فقط أجود المكونات الطبيعية.">Sans conservateurs, sans colorants artificiels. Seulement les meilleurs ingrédients naturels.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="svc-icon"><i class="fas fa-headset"></i></div>
+        <h3 data-fr="Conseil personnalisé" data-ar="استشارة شخصية">Conseil personnalisé</h3>
+        <p data-fr="Notre équipe vous guide pour choisir l'assortiment parfait selon vos goûts et votre budget." data-ar="فريقنا يرشدكم لاختيار التشكيلة المثالية حسب ذوقكم وميزانيتكم.">Notre équipe vous guide pour choisir l'assortiment parfait selon vos goûts et votre budget.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PRODUCTS ========== -->
+<section id="products" class="section-products">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow" data-fr="Notre boutique" data-ar="متجرنا">Notre boutique</p>
+      <h2 data-fr="Nos Spécialités" data-ar="تخصصاتنا">Nos Spécialités</h2>
+    </div>
+
+    <!-- Filters -->
+    <div class="product-filters" id="productFilters">
+      <button class="filter-btn active" data-filter="all"         data-fr="Tout"           data-ar="الكل">Tout</button>
+      <button class="filter-btn"        data-filter="sec"         data-fr="Gâteaux secs"   data-ar="حلويات جافة">Gâteaux secs</button>
+      <button class="filter-btn"        data-filter="miel"        data-fr="Baklava &amp; Miel" data-ar="بقلاوة وعسل">Baklava &amp; Miel</button>
+      <button class="filter-btn"        data-filter="traditionnel" data-fr="Traditionnel"  data-ar="تقليدي">Traditionnel</button>
+      <button class="filter-btn"        data-filter="mariage"     data-fr="Mariage"        data-ar="زفاف">Mariage</button>
+    </div>
+
+    <!-- Grid -->
+    <div class="products-grid" id="productsGrid">
+
+      <div class="product-card reveal" data-category="sec">
+        <div class="product-img-wrap">
+          <img src="images/makroud.jpg" alt="Makroud au miel"
+               onerror="this.parentElement.style.background='linear-gradient(135deg,#C8973A33,#C8973A11)';this.style.display='none'"/>
+          <div class="product-overlay">
+            <button class="btn-quickview" data-id="1" data-fr="Aperçu rapide" data-ar="معاينة سريعة">Aperçu rapide</button>
+          </div>
+          <span class="product-badge" data-fr="Bestseller" data-ar="الأكثر مبيعاً">Bestseller</span>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name" data-fr="Makroud au miel" data-ar="مقروض بالعسل">Makroud au miel</h3>
+          <p class="product-desc" data-fr="Semoule fine, dattes fraîches, miel de jujubier" data-ar="سميد ناعم، تمر طازج، عسل السدر">Semoule fine, dattes fraîches, miel de jujubier</p>
+          <div class="product-footer">
+            <span class="product-price">650 <span class="currency" data-fr="DA / 500g" data-ar="دج / 500غ">DA / 500g</span></span>
+            <button class="btn-add-cart" data-id="1" data-name-fr="Makroud au miel" data-name-ar="مقروض بالعسل" data-price="650"><i class="fas fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-category="miel">
+        <div class="product-img-wrap">
+          <img src="images/baklava.jpg" alt="Baklava aux amandes"
+               onerror="this.parentElement.style.background='linear-gradient(135deg,#C8973A33,#C8973A11)';this.style.display='none'"/>
+          <div class="product-overlay">
+            <button class="btn-quickview" data-id="2" data-fr="Aperçu rapide" data-ar="معاينة سريعة">Aperçu rapide</button>
+          </div>
+          <span class="product-badge badge-new" data-fr="Nouveau" data-ar="جديد">Nouveau</span>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name" data-fr="Baklava aux amandes" data-ar="بقلاوة باللوز">Baklava aux amandes</h3>
+          <p class="product-desc" data-fr="Pâte filo croustillante, amandes grillées, sirop de miel" data-ar="عجينة فيلو مقرمشة، لوز محمص، شراب عسل">Pâte filo croustillante, amandes grillées, sirop de miel</p>
+          <div class="product-footer">
+            <span class="product-price">850 <span class="currency" data-fr="DA / 500g" data-ar="دج / 500غ">DA / 500g</span></span>
+            <button class="btn-add-cart" data-id="2" data-name-fr="Baklava aux amandes" data-name-ar="بقلاوة باللوز" data-price="850"><i class="fas fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-category="sec">
+        <div class="product-img-wrap">
+          <img src="images/gazelle.jpg" alt="Cornes de gazelle"
+               onerror="this.parentElement.style.background='linear-gradient(135deg,#C8973A33,#C8973A11)';this.style.display='none'"/>
+          <div class="product-overlay">
+            <button class="btn-quickview" data-id="3" data-fr="Aperçu rapide" data-ar="معاينة سريعة">Aperçu rapide</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name" data-fr="Cornes de gazelle" data-ar="قرون الغزال">Cornes de gazelle</h3>
+          <p class="product-desc" data-fr="Amandes effilées, eau de rose, cannelle — recette de grand-mère" data-ar="لوز مقطع، ماء الورد، قرفة — وصفة الجدة">Amandes effilées, eau de rose, cannelle — recette de grand-mère</p>
+          <div class="product-footer">
+            <span class="product-price">700 <span class="currency" data-fr="DA / 500g" data-ar="دج / 500غ">DA / 500g</span></span>
+            <button class="btn-add-cart" data-id="3" data-name-fr="Cornes de gazelle" data-name-ar="قرون الغزال" data-price="700"><i class="fas fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-category="traditionnel">
+        <div class="product-img-wrap">
+          <img src="images/griwech.jpg" alt="Griwech"
+               onerror="this.parentElement.style.background='linear-gradient(135deg,#C8973A33,#C8973A11)';this.style.display='none'"/>
+          <div class="product-overlay">
+            <button class="btn-quickview" data-id="4" data-fr="Aperçu rapide" data-ar="معاينة سريعة">Aperçu rapide</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name" data-fr="Griwech au miel" data-ar="قريوش بالعسل">Griwech au miel</h3>
+          <p class="product-desc" data-fr="Beignets torsadés frits, nappés de miel pur et de graines de sésame" data-ar="عجينة ملتوية مقلية، مغطاة بالعسل الصافي وبذور السمسم">Beignets torsadés frits, nappés de miel pur et de graines de sésame</p>
+          <div class="product-footer">
+            <span class="product-price">550 <span class="currency" data-fr="DA / 500g" data-ar="دج / 500غ">DA / 500g</span></span>
+            <button class="btn-add-cart" data-id="4" data-name-fr="Griwech au miel" data-name-ar="قريوش بالعسل" data-price="550"><i class="fas fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-category="traditionnel">
+        <div class="product-img-wrap">
+          <img src="images/zlabia.jpg" alt="Zlabia"
+               onerror="this.parentElement.style.background='linear-gradient(135deg,#C8973A33,#C8973A11)';this.style.display='none'"/>
+          <div class="product-overlay">
+            <button class="btn-quickview" data-id="5" data-fr="Aperçu rapide" data-ar="معاينة سريعة">Aperçu rapide</button>
+          </div>
+          <span class="product-badge badge-promo" data-fr="Promo" data-ar="عرض">Promo</span>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name" data-fr="Zlabia dorée" data-ar="زلابية ذهبية">Zlabia dorée</h3>
+          <p class="product-desc" data-fr="Pâte levée frite, trempée dans un sirop parfumé à l'eau de fleur d'oranger" data-ar="عجينة مقلية منقوعة في شراب معطر بماء زهر البرتقال">Pâte levée frite, trempée dans un sirop parfumé à l'eau de fleur d'oranger</p>
+          <div class="product-footer">
+            <span class="product-price">480 <span class="currency" data-fr="DA / 500g" data-ar="دج / 500غ">DA / 500g</span></span>
+            <button class="btn-add-cart" data-id="5" data-name-fr="Zlabia dorée" data-name-ar="زلابية ذهبية" data-price="480"><i class="fas fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-category="mariage">
+        <div class="product-img-wrap">
+          <img src="images/mariage.jpg" alt="Plateau mariage"
+               onerror="this.parentElement.style.background='linear-gradient(135deg,#C8973A33,#C8973A11)';this.style.display='none'"/>
+          <div class="product-overlay">
+            <button class="btn-quickview" data-id="6" data-fr="Aperçu rapide" data-ar="معاينة سريعة">Aperçu rapide</button>
+          </div>
+          <span class="product-badge badge-premium" data-fr="Premium" data-ar="مميز">Premium</span>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name" data-fr="Plateau mariage royal" data-ar="صينية زواج ملكية">Plateau mariage royal</h3>
+          <p class="product-desc" data-fr="Assortiment luxueux 2 kg : baklava, makroud, cornes de gazelle, sablés..." data-ar="تشكيلة فاخرة 2 كغ: بقلاوة، مقروض، قرون غزال، سبلي...">Assortiment luxueux 2 kg : baklava, makroud, cornes de gazelle, sablés...</p>
+          <div class="product-footer">
+            <span class="product-price">2800 <span class="currency" data-fr="DA / plateau" data-ar="دج / صينية">DA / plateau</span></span>
+            <button class="btn-add-cart" data-id="6" data-name-fr="Plateau mariage royal" data-name-ar="صينية زواج ملكية" data-price="2800"><i class="fas fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-category="sec">
+        <div class="product-img-wrap">
+          <img src="images/sable.jpg" alt="Sablés algériens"
+               onerror="this.parentElement.style.background='linear-gradient(135deg,#C8973A33,#C8973A11)';this.style.display='none'"/>
+          <div class="product-overlay">
+            <button class="btn-quickview" data-id="7" data-fr="Aperçu rapide" data-ar="معاينة سريعة">Aperçu rapide</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name" data-fr="Sablés algériens" data-ar="سبلي جزائري">Sablés algériens</h3>
+          <p class="product-desc" data-fr="Fondants en bouche, au beurre frais et confiture de fraise maison" data-ar="يذوب في الفم، بالزبدة الطازجة ومربى الفراولة البيتية">Fondants en bouche, au beurre frais et confiture de fraise maison</p>
+          <div class="product-footer">
+            <span class="product-price">600 <span class="currency" data-fr="DA / 500g" data-ar="دج / 500غ">DA / 500g</span></span>
+            <button class="btn-add-cart" data-id="7" data-name-fr="Sablés algériens" data-name-ar="سبلي جزائري" data-price="600"><i class="fas fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-category="miel">
+        <div class="product-img-wrap">
+          <img src="images/chbah.jpg" alt="Chbah el qdhi"
+               onerror="this.parentElement.style.background='linear-gradient(135deg,#C8973A33,#C8973A11)';this.style.display='none'"/>
+          <div class="product-overlay">
+            <button class="btn-quickview" data-id="8" data-fr="Aperçu rapide" data-ar="معاينة سريعة">Aperçu rapide</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name" data-fr="Chbah El Qdhi" data-ar="شبه القاضي">Chbah El Qdhi</h3>
+          <p class="product-desc" data-fr="Pâte d'amandes parfumée à l'eau de fleur d'oranger, enrobée de fondant blanc" data-ar="عجينة لوز معطرة بماء الزهر، مغطاة بغلاف أبيض">Pâte d'amandes parfumée à l'eau de fleur d'oranger, enrobée de fondant blanc</p>
+          <div class="product-footer">
+            <span class="product-price">900 <span class="currency" data-fr="DA / 500g" data-ar="دج / 500غ">DA / 500g</span></span>
+            <button class="btn-add-cart" data-id="8" data-name-fr="Chbah El Qdhi" data-name-ar="شبه القاضي" data-price="900"><i class="fas fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-category="mariage">
+        <div class="product-img-wrap">
+          <img src="images/kalb.jpg" alt="Kalb el louz"
+               onerror="this.parentElement.style.background='linear-gradient(135deg,#C8973A33,#C8973A11)';this.style.display='none'"/>
+          <div class="product-overlay">
+            <button class="btn-quickview" data-id="9" data-fr="Aperçu rapide" data-ar="معاينة سريعة">Aperçu rapide</button>
+          </div>
+          <span class="product-badge" data-fr="Spécialité" data-ar="تخصص">Spécialité</span>
+        </div>
+        <div class="product-info">
+          <h3 class="product-name" data-fr="Kalb El Louz" data-ar="قلب اللوز">Kalb El Louz</h3>
+          <p class="product-desc" data-fr="Semoule fine, poudre d'amandes, miel et sirop — le gâteau emblématique algérien" data-ar="سميد ناعم، مسحوق لوز، عسل وشراب — الحلوى الجزائرية الأيقونية">Semoule fine, poudre d'amandes, miel et sirop — le gâteau emblématique algérien</p>
+          <div class="product-footer">
+            <span class="product-price">750 <span class="currency" data-fr="DA / 500g" data-ar="دج / 500غ">DA / 500g</span></span>
+            <button class="btn-add-cart" data-id="9" data-name-fr="Kalb El Louz" data-name-ar="قلب اللوز" data-price="750"><i class="fas fa-plus"></i></button>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /products-grid -->
+  </div>
+</section>
+
+<!-- ========== CART SIDEBAR ========== -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-sidebar" id="cartSidebar">
+  <div class="cart-header">
+    <h3 data-fr="Votre commande" data-ar="طلبك">Votre commande</h3>
+    <button class="cart-close" id="cartClose"><i class="fas fa-times"></i></button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <p class="cart-empty" data-fr="Votre panier est vide" data-ar="سلتك فارغة">Votre panier est vide</p>
+  </div>
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span data-fr="Total" data-ar="المجموع">Total</span>
+      <strong><span id="cartTotal">0</span> DA</strong>
+    </div>
+    <button class="btn-order" id="btnOrder">
+      <i class="fab fa-whatsapp"></i>
+      <span data-fr="Commander via WhatsApp" data-ar="اطلب عبر واتساب">Commander via WhatsApp</span>
+    </button>
+  </div>
+</aside>
+
+<!-- ========== ORDER MODAL ========== -->
+<div class="modal-overlay" id="orderModal">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button>
+    <div class="modal-icon"><i class="fab fa-whatsapp"></i></div>
+    <h3 data-fr="Vos coordonnées" data-ar="بياناتك">Vos coordonnées</h3>
+    <p data-fr="Renseignez vos informations pour finaliser la commande :" data-ar="أدخل بياناتك لإتمام الطلب :">Renseignez vos informations pour finaliser la commande :</p>
+    <form id="orderForm" novalidate>
+      <div class="form-group">
+        <label data-fr="Nom complet *" data-ar="الاسم الكامل *">Nom complet *</label>
+        <input type="text" id="clientName" required placeholder="Ex: Fatima Benali" autocomplete="name"/>
+      </div>
+      <div class="form-group">
+        <label data-fr="Téléphone *" data-ar="رقم الهاتف *">Téléphone *</label>
+        <input type="tel" id="clientPhone" required placeholder="05XX XX XX XX" autocomplete="tel"/>
+      </div>
+      <div class="form-group">
+        <label data-fr="Adresse de livraison" data-ar="عنوان التوصيل">Adresse de livraison</label>
+        <input type="text" id="clientAddress" placeholder="Rue, Cité, Commune..." autocomplete="street-address"/>
+      </div>
+      <div class="form-group">
+        <label data-fr="Notes (occasion, allergies...)" data-ar="ملاحظات (مناسبة، حساسية...)">Notes</label>
+        <textarea id="clientNotes" rows="3" placeholder="Ex: Pour un mariage, sans noix..."></textarea>
+      </div>
+      <button type="submit" class="btn-confirm">
+        <i class="fab fa-whatsapp"></i>
+        <span data-fr="Confirmer &amp; envoyer sur WhatsApp" data-ar="تأكيد وإرسال عبر واتساب">Confirmer &amp; envoyer sur WhatsApp</span>
+      </button>
+    </form>
+  </div>
+</div>
+
+<!-- ========== GALLERY ========== -->
+<section id="gallery" class="section-gallery">
+  <div class="gallery-dark-overlay"></div>
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow light" data-fr="Notre atelier en images" data-ar="ورشتنا بالصور">Notre atelier en images</p>
+      <h2 class="light" data-fr="Galerie Photos" data-ar="معرض الصور">Galerie Photos</h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item reveal" data-index="0">
+        <img src="images/gallery-1.jpg" alt="Makroud artisanal"
+             onerror="this.parentElement.style.background='linear-gradient(135deg,#C8973A,#5C2E0E)'"/>
+        <div class="gallery-hover"><i class="fas fa-search-plus"></i></div>
+      </div>
+      <div class="gallery-item gallery-wide reveal" data-index="1">
+        <img src="images/gallery-2.jpg" alt="Plateau de baklava"
+             onerror="this.parentElement.style.background='linear-gradient(135deg,#3A1C0A,#C8973A)'"/>
+        <div class="gallery-hover"><i class="fas fa-search-plus"></i></div>
+      </div>
+      <div class="gallery-item reveal" data-index="2">
+        <img src="images/gallery-3.jpg" alt="Cornes de gazelle"
+             onerror="this.parentElement.style.background='linear-gradient(135deg,#8B4513,#C8973A)'"/>
+        <div class="gallery-hover"><i class="fas fa-search-plus"></i></div>
+      </div>
+      <div class="gallery-item gallery-tall reveal" data-index="3">
+        <img src="images/gallery-4.jpg" alt="Fabrication à la main"
+             onerror="this.parentElement.style.background='linear-gradient(135deg,#2D5016,#C8973A)'"/>
+        <div class="gallery-hover"><i class="fas fa-search-plus"></i></div>
+      </div>
+      <div class="gallery-item reveal" data-index="4">
+        <img src="images/gallery-5.jpg" alt="Zlabia"
+             onerror="this.parentElement.style.background='linear-gradient(225deg,#C8973A,#3A1C0A)'"/>
+        <div class="gallery-hover"><i class="fas fa-search-plus"></i></div>
+      </div>
+      <div class="gallery-item reveal" data-index="5">
+        <img src="images/gallery-6.jpg" alt="Boîte cadeau"
+             onerror="this.parentElement.style.background='linear-gradient(135deg,#5C2E0E,#C8973A)'"/>
+        <div class="gallery-hover"><i class="fas fa-search-plus"></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lb-close"  id="lbClose"><i class="fas fa-times"></i></button>
+  <button class="lb-prev"   id="lbPrev"><i class="fas fa-chevron-left"></i></button>
+  <button class="lb-next"   id="lbNext"><i class="fas fa-chevron-right"></i></button>
+  <div class="lb-img-wrap">
+    <img src="" alt="" id="lbImg"/>
+  </div>
+</div>
+
+<!-- ========== TESTIMONIALS ========== -->
+<section id="testimonials" class="section-testimonials">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow" data-fr="Ce que disent nos clients" data-ar="ما يقوله عملاؤنا">Ce que disent nos clients</p>
+      <h2 data-fr="Avis Clients" data-ar="آراء العملاء">Avis Clients</h2>
+    </div>
+    <div class="testimonials-slider" id="testimonialsSlider">
+      <div class="testimonials-track" id="testimonialsTrack">
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="t-text" data-fr="Le makroud est absolument délicieux ! Exactement le goût de chez nous. La livraison était rapide et l'emballage très soigné. Je commande chaque semaine !" data-ar="المقروض لذيذ بكل معنى الكلمة! تماماً كطعم بيتنا. التوصيل كان سريعاً والتغليف أنيق جداً. أطلب كل أسبوع!">Le makroud est absolument délicieux ! Exactement le goût de chez nous. La livraison était rapide et l'emballage très soigné. Je commande chaque semaine !</p>
+          <div class="t-author">
+            <div class="t-avatar">FM</div>
+            <div><strong>Fatima M.</strong><span>Alger</span></div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="t-text" data-fr="J'ai commandé un plateau mariage pour les fiançailles de ma fille. Tout le monde était émerveillé par la présentation et surtout par le goût — un vrai régal !" data-ar="طلبت صينية زواج لخطوبة ابنتي. الجميع أُعجب بالتقديم وخاصة الطعم — متعة حقيقية!">J'ai commandé un plateau mariage pour les fiançailles de ma fille. Tout le monde était émerveillé par la présentation et surtout par le goût — un vrai régal !</p>
+          <div class="t-author">
+            <div class="t-avatar">KB</div>
+            <div><strong>Khadidja B.</strong><span>Blida</span></div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="t-text" data-fr="La zlabia est exactement comme celle de ma maman ! Le service WhatsApp est très pratique, réponse rapide et livraison dans l'heure. Je recommande vivement !" data-ar="الزلابية تماماً كتلك التي تصنعها أمي! خدمة واتساب عملية جداً، رد سريع وتوصيل في الساعة. أنصح بشدة!">La zlabia est exactement comme celle de ma maman ! Le service WhatsApp est très pratique, réponse rapide et livraison dans l'heure. Je recommande vivement !</p>
+          <div class="t-author">
+            <div class="t-avatar">SR</div>
+            <div><strong>Salima R.</strong><span>Tipaza</span></div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="t-text" data-fr="Des gâteaux 100% naturels, sans conservateurs — c'est rare de nos jours. Mes enfants les adorent et je peux les commander en toute confiance pour toute la famille !" data-ar="حلويات طبيعية 100٪، بدون مواد حافظة — هذا نادر في أيامنا. أطفالي يحبونها وأطلبها بكل ثقة للعائلة!">Des gâteaux 100% naturels, sans conservateurs — c'est rare de nos jours. Mes enfants les adorent et je peux les commander en toute confiance !</p>
+          <div class="t-author">
+            <div class="t-avatar">NZ</div>
+            <div><strong>Nadia Z.</strong><span>Médéa</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <div class="slider-dots" id="sliderDots"></div>
+  </div>
+</section>
+
+<!-- ========== LOCATION ========== -->
+<section id="location" class="section-location">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow" data-fr="Où nous trouver" data-ar="أين نجدنا">Où nous trouver</p>
+      <h2 data-fr="Notre localisation" data-ar="موقعنا">Notre localisation</h2>
+    </div>
+    <div class="location-grid">
+
+      <div class="location-info reveal">
+        <div class="loc-item">
+          <div class="loc-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <strong data-fr="Adresse" data-ar="العنوان">Adresse</strong>
+            <p>Rue Didouche Mourad, Cité des Orangers<br>Blida 09000, Algérie</p>
+          </div>
+        </div>
+        <div class="loc-item">
+          <div class="loc-icon"><i class="fas fa-phone-alt"></i></div>
+          <div>
+            <strong data-fr="Téléphone" data-ar="الهاتف">Téléphone</strong>
+            <p><a href="tel:+213XXXXXXXXX">+213 XX XX XX XX</a></p>
+          </div>
+        </div>
+        <div class="loc-item">
+          <div class="loc-icon"><i class="fab fa-whatsapp"></i></div>
+          <div>
+            <strong>WhatsApp</strong>
+            <p><a id="locWhatsapp" href="#" target="_blank">+213 XX XX XX XX</a></p>
+          </div>
+        </div>
+        <div class="loc-item">
+          <div class="loc-icon"><i class="fas fa-clock"></i></div>
+          <div>
+            <strong data-fr="Horaires" data-ar="أوقات العمل">Horaires</strong>
+            <p data-fr="Lun–Sam : 08h00–20h00<br>Dimanche : 09h00–14h00" data-ar="الاثنين–السبت: 08:00–20:00<br>الأحد: 09:00–14:00">Lun–Sam : 08h00–20h00<br>Dimanche : 09h00–14h00</p>
+          </div>
+        </div>
+        <div class="loc-ctas">
+          <a id="ctaWhatsapp" href="#" target="_blank" class="btn-wa-main">
+            <i class="fab fa-whatsapp"></i>
+            <span data-fr="Commander sur WhatsApp" data-ar="اطلب عبر واتساب">Commander sur WhatsApp</span>
+          </a>
+          <a id="ctaGroup" href="#" target="_blank" class="btn-wa-group">
+            <i class="fab fa-whatsapp"></i>
+            <span data-fr="Rejoindre le groupe" data-ar="انضم للمجموعة">Rejoindre le groupe</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="map-wrap reveal">
+        <!-- Remplacez le src par votre lien d'intégration Google Maps -->
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3202!2d2.8277!3d36.4735!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzbCsDI4JzI0LjYiTiAywrA0OSc0NS45IkU!5e0!3m2!1sfr!2sdz!4v1620000000000"
+          width="100%" height="420" style="border:0;" allowfullscreen="" loading="lazy"
+          title="Localisation Nour El Djemaa">
+        </iframe>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer id="footer">
+  <div class="footer-accent-line"></div>
+  <div class="container">
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="flogo-ar">نور الجمعة</span>
+          <span class="flogo-fr">Nour El Djemaa</span>
+        </div>
+        <p data-fr="Gâteaux artisanaux algériens depuis 2009. Saveurs authentiques, recettes ancestrales, façonnés à la main avec amour." data-ar="حلويات جزائرية يدوية منذ 2009. نكهات أصيلة، وصفات موروثة، مصنوعة بالحب.">Gâteaux artisanaux algériens depuis 2009. Saveurs authentiques, recettes ancestrales, façonnés à la main avec amour.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" id="footerWa" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-fr="Navigation" data-ar="التنقل">Navigation</h4>
+        <ul>
+          <li><a href="#services"     data-fr="Nos Services"  data-ar="خدماتنا">Nos Services</a></li>
+          <li><a href="#products"     data-fr="Boutique"      data-ar="المتجر">Boutique</a></li>
+          <li><a href="#gallery"      data-fr="Galerie"       data-ar="المعرض">Galerie</a></li>
+          <li><a href="#testimonials" data-fr="Avis clients"  data-ar="آراء العملاء">Avis clients</a></li>
+          <li><a href="#location"     data-fr="Localisation"  data-ar="موقعنا">Localisation</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-fr="Spécialités" data-ar="التخصصات">Spécialités</h4>
+        <ul>
+          <li><a href="#products" data-fr="Makroud au miel"   data-ar="مقروض بالعسل">Makroud au miel</a></li>
+          <li><a href="#products" data-fr="Baklava"           data-ar="بقلاوة">Baklava</a></li>
+          <li><a href="#products" data-fr="Cornes de gazelle" data-ar="قرون الغزال">Cornes de gazelle</a></li>
+          <li><a href="#products" data-fr="Zlabia"            data-ar="زلابية">Zlabia</a></li>
+          <li><a href="#products" data-fr="Kalb El Louz"      data-ar="قلب اللوز">Kalb El Louz</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-fr="Mentions légales" data-ar="البيانات القانونية">Mentions légales</h4>
+        <ul class="legal-list">
+          <li><span>RC&nbsp;:</span> 09/00-XXXXX B 09</li>
+          <li><span>NIF&nbsp;:</span> XXXXXXXXXXXXXXX</li>
+          <li><span>NIS&nbsp;:</span> XXXXXXXXXXXXXXX</li>
+          <li><span data-fr="Art.&nbsp;:" data-ar="نشاط:">Art.&nbsp;:</span>
+              <span data-fr="Pâtisserie artisanale" data-ar="حلويات يدوية">Pâtisserie artisanale</span></li>
+        </ul>
+      </div>
+
+    </div><!-- /footer-grid -->
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="currentYear"></span>
+         <span data-fr="Nour El Djemaa. Tous droits réservés." data-ar="نور الجمعة. جميع الحقوق محفوظة.">Nour El Djemaa. Tous droits réservés.</span>
+      </p>
+      <p data-fr="Fait avec ❤️ en Algérie" data-ar="صُنع بـ❤️ في الجزائر">Fait avec ❤️ en Algérie</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
